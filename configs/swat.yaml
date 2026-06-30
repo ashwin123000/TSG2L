@@ -1,0 +1,27 @@
+dataset: swat
+device: cuda:0
+data_root: datasets/anomaly/swat
+run_name: swat_run
+output_dir: training/anomaly
+checkpoint_name: checkpoint.pt
+
+size_cent: 30
+size_1: 30
+epoch: 6
+epoch_1: 1
+gru_dime: 150
+a_3: 300
+c: 12
+pred_len: 34
+pre_len: 100
+batch_size: 100
+p_recon: 0.5
+p: 0.5
+multi: 3
+count: 3
+port: 20
+delay: 7
+
+gpu: 0
+seed: 42
+max_threads: 8
